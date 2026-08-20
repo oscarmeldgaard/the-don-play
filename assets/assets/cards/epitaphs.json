@@ -1,0 +1,316 @@
+{
+  "epitaphs": [
+    {
+      "id": "ep_vote_t0",
+      "ending": "family.empty",
+      "tier": 0,
+      "text": "Three of them sat in a back room and worked out which one owed him the courtesy of doing it himself. That is what he was worth by the end. A courtesy."
+    },
+    {
+      "id": "ep_vote_t1_split",
+      "ending": "family.empty",
+      "tier": 1,
+      "requires": ["house_split"],
+      "text": "The house had been in two pieces for a year and every man in it had picked a side. All the vote did was write it down."
+    },
+    {
+      "id": "ep_vote_t1_sally",
+      "ending": "family.empty",
+      "tier": 1,
+      "requires": ["sally_humiliated"],
+      "text": "He put his own uncle on the floor in front of people once, and the man never raised it again. He did not have to. Everybody in that back room had been standing there."
+    },
+    {
+      "id": "ep_vote_t2_war",
+      "ending": "family.empty",
+      "tier": 2,
+      "requires": ["house_split", "at_war"],
+      "text": "Half a house on one side of him and a war on the other, and the men in the middle had to choose one. They chose the half that let them stop."
+    },
+    {
+      "id": "ep_vote_t3_sally_dead",
+      "ending": "family.empty",
+      "tier": 3,
+      "requires": ["sally_dead"],
+      "text": "The only man in this thing who could have stood up in that room and ended the conversation was one he had already buried. He went to the funeral. He should have counted the faces at it."
+    },
+
+    {
+      "id": "ep_statue_t0",
+      "ending": "family.full",
+      "tier": 0,
+      "text": "Everybody loved him and nobody asked him anything. You can be both of those at once, and only one of them pays."
+    },
+    {
+      "id": "ep_statue_t1_legit",
+      "ending": "family.full",
+      "tier": 1,
+      "requires": ["adler_legit_front"],
+      "text": "He made it all clean and they loved him for it, and then somebody noticed that a clean business does not need a boss. It needs a manager."
+    },
+    {
+      "id": "ep_statue_t2_split",
+      "ending": "family.full",
+      "tier": 2,
+      "requires": ["adler_legit_front", "house_split"],
+      "text": "Two tables, both of them fond of him, neither of them asking him anything. A man can be adored by a family that has quietly stopped being one."
+    },
+    {
+      "id": "ep_statue_t3_seat",
+      "ending": "family.full",
+      "tier": 3,
+      "requires": ["seat_recognised"],
+      "text": "The table finally learned his name, and by then his own men had stopped needing it. He was somebody everywhere except in his own club."
+    },
+
+    {
+      "id": "ep_sanctioned_t0",
+      "ending": "commission.empty",
+      "tier": 0,
+      "text": "They stopped taking his calls, and then they settled it. He never heard the vote. Not hearing it is the whole point of that kind of vote."
+    },
+    {
+      "id": "ep_sanctioned_t1_snub",
+      "ending": "commission.empty",
+      "tier": 1,
+      "requires": ["commission_snubbed"],
+      "text": "He did not go to the sit-down. A man can do that once. He found out exactly how many times a man can do that."
+    },
+    {
+      "id": "ep_sanctioned_t2_war",
+      "ending": "commission.empty",
+      "tier": 2,
+      "requires": ["at_war", "commission_snubbed"],
+      "text": "He started something he had not asked about, and then did not come when he was called. That table does not punish a war. It punishes not being asked."
+    },
+    {
+      "id": "ep_sanctioned_t3_owed",
+      "ending": "commission.empty",
+      "tier": 3,
+      "requires": ["braca_owes_you"],
+      "speaker": "DON BRACA",
+      "text": "I owed him. I would like that said out loud, because it is true and because nobody else in that room was going to say it. Then they asked me, and I put my hand up with everybody else."
+    },
+
+    {
+      "id": "ep_errandboy_t0",
+      "ending": "commission.full",
+      "tier": 0,
+      "text": "He said yes to that table for years and they sent him everywhere. A man they trust with everything is a man they never have to give anything."
+    },
+    {
+      "id": "ep_errandboy_t1_sponsor",
+      "ending": "commission.full",
+      "tier": 1,
+      "requires": ["braca_sponsor"],
+      "text": "Somebody put his name in at that table, and after that he belonged to it. A sponsor is a man who lends you his weight and then tells you where to carry it."
+    },
+    {
+      "id": "ep_errandboy_t2_dope",
+      "ending": "commission.full",
+      "tier": 2,
+      "requires": ["dope_banned", "braca_sponsor"],
+      "text": "They wanted the rule enforced and they wanted somebody who was not them to be the one enforcing it. He was so pleased to have been asked that he never worked out which of those two things he was for."
+    },
+    {
+      "id": "ep_errandboy_t3_owed",
+      "ending": "commission.full",
+      "tier": 3,
+      "requires": ["seat_owed"],
+      "text": "They owed him. That is the part people do not believe when they hear it. They owed him, and they sent him anyway, and he went anyway."
+    },
+
+    {
+      "id": "ep_beneath_t0",
+      "ending": "cops.empty",
+      "tier": 0,
+      "text": "Nobody was hunting him at the end. You would think that is the good outcome. It only means nobody was buying either."
+    },
+    {
+      "id": "ep_beneath_t1_refused",
+      "ending": "cops.empty",
+      "tier": 1,
+      "requires": ["kiernan_refused"],
+      "text": "He stopped paying the captain and spent a month thinking he had been clever about it. Nobody sells protection to a man nobody is hunting."
+    },
+    {
+      "id": "ep_beneath_t1_cold",
+      "ending": "cops.empty",
+      "tier": 1,
+      "requires": ["kiernan_cold"],
+      "text": "The captain stopped taking his call before he stopped taking his envelope. That is the order those two things happen in, and it is the only warning anybody gets."
+    },
+    {
+      "id": "ep_beneath_t2_legit",
+      "ending": "cops.empty",
+      "tier": 2,
+      "requires": ["adler_legit_front", "kiernan_cold"],
+      "text": "He made the whole thing so quiet and so lawful that the law lost interest in it, and then found out the law’s interest had been the last thing anybody was frightened of."
+    },
+    {
+      "id": "ep_beneath_t3_debt",
+      "ending": "cops.empty",
+      "tier": 3,
+      "requires": ["debt_detective"],
+      "text": "His father bought a detective and he inherited the arrangement and let it go quiet. There is a man in a precinct somewhere who stopped hearing that name and never once wondered why."
+    },
+
+    {
+      "id": "ep_indictment_t0",
+      "ending": "cops.full",
+      "tier": 0,
+      "text": "They never needed a body. They needed a pattern, and he drew them one, a loud week at a time."
+    },
+    {
+      "id": "ep_indictment_t1_feds",
+      "ending": "cops.full",
+      "tier": 1,
+      "requires": ["feds_active"],
+      "text": "It was not the precinct. It was the other thing, the federal thing, and the captain he had been paying since his father’s day could not put a hand near it."
+    },
+    {
+      "id": "ep_indictment_t2_pension",
+      "ending": "cops.full",
+      "tier": 2,
+      "requires": ["feds_active", "fallon_pension_touched"],
+      "text": "It was the pension fund. It was always going to be the pension fund. That money has a government on the other end of it and everybody in this business knows so, including him, on the day he said yes."
+    },
+    {
+      "id": "ep_indictment_t3_debt",
+      "ending": "cops.full",
+      "tier": 3,
+      "requires": ["debt_detective"],
+      "text": "His father’s captain is the reason there was already a folder with that surname on the front of it. He did not start the file. He only filled it."
+    },
+
+    {
+      "id": "ep_payday_t0",
+      "ending": "cash.empty",
+      "tier": 0,
+      "text": "The envelopes went late, then light, then not at all. Men will forgive a great deal. They do not forgive a Friday."
+    },
+    {
+      "id": "ep_payday_t1_war",
+      "ending": "cash.empty",
+      "tier": 1,
+      "requires": ["at_war"],
+      "text": "A war eats money the way a fire eats a room, and nobody stops in the middle of one to tell you which Friday was the last good one."
+    },
+    {
+      "id": "ep_payday_t2_docks",
+      "ending": "cash.empty",
+      "tier": 2,
+      "requires": ["at_war", "docks_taken"],
+      "text": "He took the piers and then had to hold them, and holding a thing costs more than taking it every time. The envelopes paid for that, right up until they stopped."
+    },
+    {
+      "id": "ep_payday_t3_debt",
+      "ending": "cash.empty",
+      "tier": 3,
+      "requires": ["debt_bookmaker"],
+      "text": "His father wrote off a debt he should have collected, and the man who was forgiven told the story in every club in Brooklyn. After that the money was always on its way out."
+    },
+
+    {
+      "id": "ep_paperwork_t0",
+      "ending": "cash.full",
+      "tier": 0,
+      "text": "They will never have him for the things he actually did. They had him for a house he could not explain."
+    },
+    {
+      "id": "ep_paperwork_t1_legit",
+      "ending": "cash.full",
+      "tier": 1,
+      "requires": ["adler_legit_front"],
+      "text": "The clean company was the entire idea. It was also a filing cabinet, and it filed everything, and it never once forgot a thing."
+    },
+    {
+      "id": "ep_paperwork_t2_feds",
+      "ending": "cash.full",
+      "tier": 2,
+      "requires": ["adler_legit_front", "feds_active"],
+      "text": "A legitimate business keeps records, and federal people read records for a living. He built them a library and put his own name on the spine of it."
+    },
+    {
+      "id": "ep_paperwork_t3_debt",
+      "ending": "cash.full",
+      "tier": 3,
+      "requires": ["debt_alderman"],
+      "text": "There was a politician his father paid for, and politicians keep receipts the way other men keep grudges. Nobody warned him. Everybody assumed he knew."
+    },
+
+    {
+      "id": "ep_seat_t0",
+      "ending": "oldAge",
+      "tier": 0,
+      "text": "He went in his own bed, in his own house, with an argument going on downstairs that nobody thought to keep quiet for. Every man who ever voted on him was already dead."
+    },
+    {
+      "id": "ep_seat_t1_known",
+      "ending": "oldAge",
+      "tier": 1,
+      "requires": ["seat_recognised"],
+      "text": "He got as far as being known at that table. Not seated. Known. He said more than once that they were the same thing, and he knew quite well that they were not."
+    },
+    {
+      "id": "ep_seat_t2_standing",
+      "ending": "oldAge",
+      "tier": 2,
+      "requires": ["seat_standing"],
+      "text": "He stood on his own at the end and nothing ever came for him. Men have been buried for less than what he refused, and he died old, in a bed, with his wife downstairs."
+    },
+    {
+      "id": "ep_seat_t3_full",
+      "ending": "oldAge",
+      "tier": 3,
+      "requires": ["seat_taken"],
+      "speaker": "GIULIA",
+      "text": "They spent thirty years deciding what to do about him and never decided, and then he was old, and then it did not matter. He would have called that winning. I am not sure it is, but he earned the right to call it whatever he liked."
+    }
+  ],
+
+  "attribution": {
+    "family.empty": {
+      "claim": ["DUKE", "UNCLE SALLY", "ANGELO"],
+      "reserve": "A SOLDIER"
+    },
+    "family.full": {
+      "claim": ["AURELIO", "UNCLE SALLY", "ADLER"],
+      "reserve": "THE CLUB"
+    },
+    "commission.empty": {
+      "claim": ["DON BRACA", "UNCLE SALLY", "AURELIO"],
+      "reserve": "THE PHONE"
+    },
+    "commission.full": {
+      "claim": ["DON BRACA", "AURELIO", "DUKE"],
+      "reserve": "THE PHONE"
+    },
+    "cops.empty": {
+      "claim": ["CAPT. KIERNAN", "DET. RANIERI", "MOE WILLS"],
+      "reserve": "THE STREET"
+    },
+    "cops.full": {
+      "claim": ["DET. RANIERI", "ADLER", "CAPT. KIERNAN"],
+      "reserve": "THE PAPERS"
+    },
+    "cash.empty": {
+      "claim": ["ADLER", "DUKE", "ROSA"],
+      "reserve": "THE CLUB"
+    },
+    "cash.full": {
+      "claim": ["ADLER", "DET. RANIERI", "AURELIO"],
+      "reserve": "THE PAPERS"
+    },
+    "oldAge": {
+      "claim": ["GIULIA", "CONCETTA", "FATHER COLLA"],
+      "reserve": "THE CLUB"
+    }
+  },
+
+  "noOut": [
+    "There was nothing on the table for him that day. Both roads went to the same place and he had to pick one of them.",
+    "He did not get it wrong. There was no right one to get.",
+    "Some days a man is handed a choice that is only a choice on paper. That was one of them."
+  ]
+}
